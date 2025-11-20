@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal da Leitura</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="login-container" class="login-container">
+    <h1>Portal da Leitura</h1>
+    <p>Seja Bem-vindo(a) ao Portal da Leitura</p>
+    <input type="email" id="email" placeholder="Email" />
+    <input type="password" id="password" placeholder="Senha" />
+    <button id="loginBtn">Entrar</button>
+    <p id="error-message"></p>
+  </div>
+
+  <div id="main-container" class="hidden fade-container">
+    <nav>
+      <div class="nav-left">
+        <h1 class="logo">Portal da Leitura</h1>
+      </div>
+      <div class="nav-center">
+        <button class="nav-btn" onclick="scrollToSection('available')">Livros Disponíveis</button>
+        <button class="nav-btn" onclick="scrollToSection('rented')">Alugados</button>
+      </div>
+      <div class="nav-right">
+        <h2>Olá, <span id="userName">Usuário</span></h2>
+        <button id="logoutBtn">Sair</button>
+      </div>
+    </nav>
+
+    <div class="content">
+      <h3 id="available">Livros disponíveis</h3>
+      <div class="grid" id="bookGrid"></div>
+
+      <h3 id="rented">Seus livros alugados</h3>
+      <div class="grid" id="rentedBooks"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

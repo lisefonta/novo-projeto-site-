@@ -1,0 +1,232 @@
+:root {
+  --bg-color: #0d0d0d;
+  --text-color: #ffffff;
+  --accent-color: #ff7a00;
+  --card-bg: #1a1a1a;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* ===== LOGIN PAGE ===== */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+  transition: opacity 0.8s ease, filter 0.8s ease;
+}
+
+.login-container.fade-out {
+  opacity: 0;
+  filter: blur(6px);
+  pointer-events: none;
+}
+
+.login-container h1 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  color: var(--accent-color);
+}
+
+.login-container p {
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+  color: #ccc;
+}
+
+.login-container input {
+  width: 250px;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  background: #222;
+  color: var(--text-color);
+}
+
+.login-container button {
+  width: 270px;
+  padding: 10px;
+  background: var(--accent-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-container button:hover {
+  background: #e56c00;
+}
+
+#error-message {
+  color: #ff4d4d;
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+/* ===== MAIN PAGE ===== */
+.hidden {
+  display: none;
+}
+
+.fade-container {
+  opacity: 0;
+  filter: blur(6px);
+  transition: opacity 1s ease, filter 1s ease;
+}
+
+.fade-container.visible {
+  opacity: 1;
+  filter: blur(0);
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111;
+  padding: 12px 30px;
+  border-bottom: 1px solid #222;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.3rem;
+  color: var(--accent-color);
+  font-weight: 600;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-right h2 {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.nav-center {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-btn {
+  background: transparent;
+  border: 1px solid var(--accent-color);
+  color: var(--accent-color);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  background: var(--accent-color);
+  color: #fff;
+}
+
+.nav-right button {
+  background: transparent;
+  border: 1px solid #ff4d4d;
+  color: #ff4d4d;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-right button:hover {
+  background: #ff4d4d;
+  color: white;
+}
+
+/* ===== CONTENT ===== */
+.content {
+  padding: 30px;
+}
+
+h3 {
+  margin-top: 40px;
+  margin-bottom: 15px;
+  color: var(--accent-color);
+  font-size: 1.4rem;
+  font-weight: 600;
+  border-left: 4px solid var(--accent-color);
+  padding-left: 10px;
+}
+
+/* ===== BOOK CARDS ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(255, 122, 0, 0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 15px rgba(255, 122, 0, 0.2);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card h4 {
+  margin: 10px 0 5px;
+  font-size: 1rem;
+}
+
+.card p {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+.card button {
+  margin-top: 8px;
+  padding: 6px 12px;
+  background: var(--accent-color);
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  background: #e56c00;
+}
+
+/* ===== SCROLL ===== */
+html {
+  scroll-behavior: smooth;
+}
